@@ -46,13 +46,30 @@ The core principle:
 
 ## Demo Videos
 
-| # | Demo | What It Shows |
-|---|------|---------------|
-| 1 | [Terminal: Full Agent Run](media/terminal_full_run.mp4) | Complete 6-step pipeline, all tool calls visible |
-| 2 | [Terminal: Chat Interface](media/terminal_chat.mp4) | User conversation in plain English |
-| 3 | [Web UI: Dashboard](media/web_ui.mp4) | Visual dashboard, forecast chart, results table |
-| 4 | [Web UI: Backend Visuals](media/web_ui_backend.mp4) | Browser run with backend flow |
-| 5 | [Custom Dataset Terminal Test](media/custom_dataset_test.mp4) | Run on uploaded/custom dataset |
+### Terminal: Full Agent Run
+[![Terminal Full Agent Run](https://img.youtube.com/vi/nWs4gz0JE2Y/hqdefault.jpg)](https://youtu.be/nWs4gz0JE2Y)
+
+*Complete 6-step pipeline, all tool calls visible*
+
+### Terminal: Chat Interface
+[![Terminal Chat Interface](https://img.youtube.com/vi/ThiDzracLaM/hqdefault.jpg)](https://youtube.com/shorts/ThiDzracLaM?feature=share)
+
+*User conversation in plain English*
+
+### Web UI: Dashboard
+[![Web UI Dashboard](https://img.youtube.com/vi/YEuiAnwCjdU/hqdefault.jpg)](https://youtube.com/shorts/YEuiAnwCjdU?feature=share)
+
+*Visual dashboard, forecast chart, results table*
+
+### Web UI: Backend Visuals
+[![Web UI Backend Visuals](https://img.youtube.com/vi/VE8bwAekjak/hqdefault.jpg)](https://youtube.com/shorts/VE8bwAekjak?feature=share)
+
+*Browser run with backend flow*
+
+### Custom Dataset Terminal Test
+[![Custom Dataset Terminal Test](https://img.youtube.com/vi/VRVO25dGKGc/hqdefault.jpg)](https://youtube.com/shorts/VRVO25dGKGc?feature=share)
+
+*Run on uploaded/custom dataset*
 
 ---
 
@@ -77,9 +94,6 @@ The core principle:
 ![GPU Comparison](images/gpu_comparison.png)
 
 *Same data, different hardware - different optimal pipeline*
-
-### Logo
-![ARRO Logo](images/logo.png)
 
 ---
 
@@ -313,8 +327,7 @@ arro/
 │   ├── dashboard.png
 │   ├── forecast_chart.png
 │   ├── terminal_chat.png
-│   ├── gpu_comparison.png
-│   └── logo.png
+│   └── gpu_comparison.png
 │
 └── examples/
       ├── cpu_demo.py          ← CPU-only simulation
