@@ -1,0 +1,10 @@
+sktime
+statsmodels
+psutil
+platformdirs
+streamlit
+plotly
+requests
+pandas
+numpy
+rich
